@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Race Day Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>🏃 Race Day Registration</h2>
+    <p class="subtitle">Find your race number and start time</p>
+
+    <label>Registration</label>
+    <div class="toggle-group">
+      <button class="toggle-btn active" id="early-btn" onclick="setEarly(true)">Early</button>
+      <button class="toggle-btn" id="late-btn" onclick="setEarly(false)">Late</button>
+    </div>
+
+    <label for="age-input">Your age</label>
+    <input type="number" id="age-input" placeholder="e.g. 25" min="1" max="100">
+
+    <button class="submit" onclick="register()">Register</button>
+
+    <div class="result" id="result">
+      <div class="result-number">Your race number</div>
+      <div class="result-value" id="result-number"></div>
+      <div class="result-time" id="result-time"></div>
+      <div class="result-desc" id="result-desc"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
